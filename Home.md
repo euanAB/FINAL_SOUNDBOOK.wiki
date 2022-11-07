@@ -1,3 +1,16 @@
+# **Introduction**
+
+Welcome to SoundBook, this is program that is part of C0452.
+This program allows users an interactive way to store songs. This can be run within any common terminal that supports Java.
+This app has the following basic functions: 
+
+ADD A NEW SONG
+REMOVE A SONG
+PRINTING A LIST OF; ALL SONGS, ALL ARTISTS, TOP SONGS
+
+
+
+
 The menu consists of a switch console that allows the user to be able to select the function that they wish to operate on the program. 
 This menu is interactive and is instructed to begin upon the running of the application utilising the terminal from the program. In this instance, Visual Studio Code has been used... 
 
