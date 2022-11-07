@@ -2,11 +2,11 @@
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = 1 | Adds a song to the list | Song Added | ok
+Menu Choice | choice = 2 | Delete Song ID | Song removed | ok
+Menu Choice | choice = 3 | Print all songs| All songs listed in table | ok
+Menu Choice | choice = 4 | Print all artists | All artists printed | ok
+Menu Choice | choice = 5 | Print all top songs | Songs over 500,000,000 printed | ok
+Menu Choice | choice = 6 | Exit and quit application | Application ended | ok
 
 
