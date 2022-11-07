@@ -20,3 +20,37 @@ Through this process; there are defiantly some things that I would like to chang
 
 
 The program works well and fulfils and exceeds the requirements of the brief.
+
+
+
+
+# Menu
+
+<img width="370" alt="image" src="https://user-images.githubusercontent.com/114670402/200296313-49cefe39-2cd1-4feb-a888-accd1d80809c.png">
+
+
+# Adding a song
+
+<img width="357" alt="image" src="https://user-images.githubusercontent.com/114670402/200296409-63a4d782-e784-4d36-99e3-585c5b3c8ca8.png">
+<img width="575" alt="image" src="https://user-images.githubusercontent.com/114670402/200296461-a0e7e3b5-d646-4dc2-8c9b-8c02752fa8c9.png">
+
+# Removing a song
+
+<img width="438" alt="image" src="https://user-images.githubusercontent.com/114670402/200296522-d963a9e5-929e-43a8-9232-1b724336271f.png">
+<img width="570" alt="image" src="https://user-images.githubusercontent.com/114670402/200296565-74cdf3dc-392b-40eb-a70c-4e2e01e74943.png">
+
+
+# Printing all songs
+<img width="570" alt="image" src="https://user-images.githubusercontent.com/114670402/200296583-bb52deb1-d849-45ba-bce4-6811ea212539.png">
+
+
+# Printing all Artists
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/114670402/200296626-c62bef63-7ce4-4bbf-8bdb-a0a782ef8ef4.png">
+
+# Printing top songs
+<img width="564" alt="image" src="https://user-images.githubusercontent.com/114670402/200296673-937bc6d3-40e8-4ac1-9fd8-318a84b70a99.png">
+
+# Exit
+
+<img width="287" alt="image" src="https://user-images.githubusercontent.com/114670402/200296709-1fa05e66-1ff1-4ef6-9a36-2c03fccf38b8.png">
