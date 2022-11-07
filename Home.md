@@ -9,6 +9,7 @@ REMOVE A SONG
 PRINTING A LIST OF; ALL SONGS, ALL ARTISTS, TOP SONGS
 
 
+Testing and Change log
 
 
 The menu consists of a switch console that allows the user to be able to select the function that they wish to operate on the program. 
