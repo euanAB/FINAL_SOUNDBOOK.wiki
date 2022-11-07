@@ -34,6 +34,13 @@ The program works well and fulfils and exceeds the requirements of the brief.
 <img width="357" alt="image" src="https://user-images.githubusercontent.com/114670402/200296409-63a4d782-e784-4d36-99e3-585c5b3c8ca8.png">
 <img width="575" alt="image" src="https://user-images.githubusercontent.com/114670402/200296461-a0e7e3b5-d646-4dc2-8c9b-8c02752fa8c9.png">
 
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Add Song | title="Title"artist="Artist"plays=99999 | Song added |  
+
+<br class="Apple-interchange-newline">
+
 # Removing a song
 
 <img width="438" alt="image" src="https://user-images.githubusercontent.com/114670402/200296522-d963a9e5-929e-43a8-9232-1b724336271f.png">
@@ -54,3 +61,4 @@ The program works well and fulfils and exceeds the requirements of the brief.
 # Exit
 
 <img width="287" alt="image" src="https://user-images.githubusercontent.com/114670402/200296709-1fa05e66-1ff1-4ef6-9a36-2c03fccf38b8.png">
+
